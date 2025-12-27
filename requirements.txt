@@ -1,0 +1,15 @@
+# Todo Console Application - Phase 1
+# No external dependencies required (Python 3.13+ standard library only)
+#
+# Phase 1 uses only standard library modules:
+# - dataclasses (Task entity)
+# - datetime (timestamps)
+# - typing (type hints)
+# - sys (console I/O)
+# - unittest (testing framework)
+#
+# Future phases may add:
+# - Phase 2: (persistence libraries if needed)
+# - Phase 3: (search/filtering libraries if needed)
+# - Phase 4: (authentication/sync libraries if needed)
+# - Phase 5: (web framework, API libraries)

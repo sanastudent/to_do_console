@@ -1,0 +1,58 @@
+[project]
+name = "todo-console-app"
+version = "1.0.0-dev"
+description = "Phase 1 console-based todo application built with AI-native development"
+readme = "README.md"
+requires-python = ">=3.13"
+license = {text = "MIT"}
+authors = [
+    {name = "Evolution of Todo Project"},
+]
+keywords = ["todo", "console", "ai-native", "spec-driven-development", "tdd"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries :: Application Frameworks",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/yourusername/todo-console-app"
+"Documentation" = "https://github.com/yourusername/todo-console-app/tree/main/specs"
+"Source" = "https://github.com/yourusername/todo-console-app"
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "."
+
+[project.scripts]
+todo = "src.todo_app:main"
+
+# Testing configuration (unittest - standard library)
+[tool.unittest]
+# No external test dependencies for Phase 1
+# Future phases may add pytest, pytest-cov, etc.
+
+# Code quality tools (optional - not used in Phase 1)
+# Uncomment for future phases
+# [tool.black]
+# line-length = 100
+# target-version = ['py313']
+
+# [tool.isort]
+# profile = "black"
+# line_length = 100
+
+# [tool.mypy]
+# python_version = "3.13"
+# warn_return_any = true
+# warn_unused_configs = true
+# disallow_untyped_defs = true
